@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Madhu Marga</string>
+
+    <string name="hive">Hive Register</string>
+    <string name="inspection">Inspection Log</string>
+    <string name="honey">Honey Tracker</string>
+
+    <string name="hive_id">Enter Hive ID</string>
+    <string name="location">Enter Location</string>
+    <string name="save_hive">Save Hive</string>
+
+    <string name="date">Enter Date</string>
+    <string name="condition">Enter Condition</string>
+    <string name="save_inspection">Save Inspection</string>
+
+    <string name="honey_amount">Enter Honey Amount</string>
+    <string name="save_honey">Save Honey</string>
+
+</resources>

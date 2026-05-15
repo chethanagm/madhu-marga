@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- TOOLBAR -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#673AB7"
+        app:title="Honey Tracker"
+        app:titleTextColor="@android:color/white" />
+
+    <!-- HONEY INPUT -->
+    <EditText
+        android:id="@+id/etHoney"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:hint="Enter Honey (kg)"
+        android:inputType="number" />
+
+    <!-- SAVE BUTTON -->
+    <Button
+        android:id="@+id/btnSaveHoney"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Save Honey" />
+
+    <!-- VIEW BUTTON -->
+    <Button
+        android:id="@+id/btnViewHoney"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="View Honey" />
+
+    <!-- SAVED DATA -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Saved Data:"
+        android:textStyle="bold" />
+
+    <!-- RESULT DISPLAY -->
+    <TextView
+        android:id="@+id/tvHoney"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:textSize="16sp" />
+
+</LinearLayout>
